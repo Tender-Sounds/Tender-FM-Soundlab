@@ -88,6 +88,11 @@ There is no installer, and the plug-in needs no Visual C++ runtime or anything e
 4. Start your DAW and rescan if it asks (in REAPER: **Options > Preferences > Plug-ins**), then add
    **Tender FM Soundlab** as a virtual instrument. Logic Pro lists Audio Units under **AU Instruments > Tender Sounds**
    (Logic has not been tried yet; see below).
+
+   If your DAW shows the VST3 but not the Audio Unit right after you copied it, restart the Mac (or log out and back in)
+   and open the DAW again. macOS registers a new Audio Unit in the background and sometimes lists it only then; nothing
+   needs to be changed.
+
 5. Optional: check the Audio Unit from Terminal. It should end with `AU VALIDATION SUCCEEDED.`
 
    ```bash

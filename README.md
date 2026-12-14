@@ -59,6 +59,11 @@ delete the folder.
 4. Start your DAW and rescan if it asks (in REAPER: **Options > Preferences > Plug-ins**), then
    **Insert > Virtual instrument on new track** and choose **Tender FM Soundlab**. Arm the track with your MIDI
    keyboard as input, play, and press **Surprise me** for a new sound.
+
+   If your DAW shows the VST3 but not the Audio Unit right after you copied it, restart the Mac (or log out and back in)
+   and open the DAW again. macOS registers a new Audio Unit in the background and sometimes lists it only then; nothing
+   needs to be changed.
+
 5. Optional: check the Audio Unit from Terminal. It should end with `AU VALIDATION SUCCEEDED.`
 
    ```bash
