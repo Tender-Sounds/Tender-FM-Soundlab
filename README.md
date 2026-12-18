@@ -9,6 +9,8 @@ builder. It plays the notes your DAW sends it, keeps everything in your DAW proj
 **Current version: 1.2** · Windows 11 (64-bit, VST3) · macOS on Apple silicon (Audio Unit and VST3) ·
 Free to use and share for non-commercial purposes. Not for resale.
 
+![Tender FM Soundlab](screenshot.png)
+
 ## Download
 
 From the [Releases](../../releases) page:
